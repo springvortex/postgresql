@@ -8,47 +8,49 @@ web
 
 ## Stack
 
-Jekyll static site, vanilla HTML/CSS/JavaScript, deployed by GitHub Pages. The repository already contains the build workflow and asset pipeline; no framework migration is part of this redesign.
+Jekyll static site, vanilla HTML/CSS/JavaScript, deployed by GitHub Pages. The repository contains the existing build workflow, popular-post generation, asset pipeline, and site checks; no framework migration is part of this product.
 
 ## Users
 
-Assumption from the site's content and explicit redesign brief: zjc and developers who arrive looking for concrete notes on Spring Cloud Alibaba, Java microservices, component deployment, and local/production workflows. They want to scan titles and categories, search a specific term, then read long technical articles with code.
+zjc and developers who build or operate PostgreSQL-backed systems. They need practical guidance on SQL, data types, index selection, statistics and query plans, MVCC and VACUUM, WAL, locks, replication, high availability, JSONB and GIS workloads, security, tuning, and troubleshooting.
 
 ## Product Purpose
 
-SpringVortex Notes is a personal technical reading room. It turns hands-on project work into durable, findable articles. Success means a visitor can identify useful material quickly, read comfortably for a long time, and jump between related articles without losing context.
+PostgreSQL 零基础实战指南 is a focused reading room for advanced relational database practice. It turns a 33-chapter guide into durable, searchable articles. Success means a reader can move from a query, workload, or operational concern to an index, planner, storage, replication, or governance decision.
 
 ## Positioning
 
-The site's distinctive material is first-hand implementation and deployment experience from a real Spring Cloud Alibaba project, not abstract framework marketing.
+The site explains PostgreSQL as a coherent database platform. SQL semantics, planner statistics, index families, MVCC maintenance, WAL durability, replication, and extension ecosystem are treated as connected engineering choices.
 
 ## Operating Context
 
-Content includes the local `spring-cloud-alibaba` project, service modules, middleware deployment, configuration, observability, and troubleshooting. Readers may arrive from search, category pages, or search results and often need code, commands, tables, and source links side by side.
+Content covers PostgreSQL fundamentals, setup, SQL, advanced SQL, data types, tables and constraints, execution plans, B-Tree and HASH indexes, GIN and GiST, BRIN and SP-GiST, statistics, query optimization, partitioning, transactions and isolation, MVCC, WAL, VACUUM, locks and wait events, Buffer Manager, background processes, physical and logical replication, high availability, extensions, JSONB and GIS practice, tuning, monitoring and troubleshooting, security, backup and recovery, MySQL comparison, project practice, interviews, and a quick-reference appendix. Readers often need SQL, execution plans, parameter tables, maintenance procedures, and architecture notes together.
 
 ## Capabilities and Constraints
 
-- Preserve existing Jekyll routes and page behavior.
-- Preserve primary Chinese navigation labels and blog content.
-- Keep desktop article recommendations and the article table of contents.
-- Keep light/dark mode, search, categories, bookmarks, about, RSS, PWA, and social sharing behavior.
+- Preserve existing Jekyll routes and article behavior.
+- Preserve primary Chinese navigation labels and article content.
+- Keep desktop popular articles and recommended reading.
+- Keep search, categories, bookmarks, about, RSS, PWA, and social sharing behavior.
 - Keep the GitHub Pages build compatible; avoid a framework or heavy runtime dependency.
+- Keep `/postgresql` as the stable base path.
 
 ## Brand Commitments
 
-Site name is SpringVortex Notes. Default author is zjc. The site language is primarily Chinese. Existing logo and favicon assets are part of the brand.
+Site name is PostgreSQL 零基础实战指南. Default author is zjc. The site language is primarily Chinese. The logo, favicon, and precise database-platform visual language are part of the brand.
 
 ## Evidence on Hand
 
-- 87 Markdown articles under `_posts/`, organized by year/month/day.
-- Real component and module notes based on the local Spring Cloud Alibaba project.
-- Existing logo, favicon, search index, RSS, and PWA assets.
+- 34 Markdown articles under `_posts/`, organized by year/month/day.
+- Article dates run from 2026-01-01 through 2026-02-03.
+- Chapters span SQL, indexing, planner behavior, concurrency and storage, replication and availability, extensions, operations, practice, interviews, and a quick-reference appendix.
+- Existing logo, favicon, search index, RSS, and PWA assets are present.
 - No testimonials, customer claims, or commercial metrics are available; none may be invented.
 
 ## Product Principles
 
-1. Reading comprehension outranks visual spectacle.
-2. Code, commands, and tables remain first-class content.
-3. Navigation and related articles should make research feel continuous.
-4. Design should feel like a precise engineering notebook, not a generic SaaS landing page.
-5. Performance and accessibility are constraints on every visual decision.
+1. Planner evidence and workload intent are explained together.
+2. SQL, execution plans, maintenance procedures, and parameter tables remain first-class content.
+3. Durability, concurrency, indexing, and replication form one platform story.
+4. Navigation and recommended reading should support continuous diagnosis.
+5. Performance and accessibility constrain every visual decision.
