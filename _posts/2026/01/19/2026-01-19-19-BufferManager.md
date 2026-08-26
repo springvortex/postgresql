@@ -6,7 +6,6 @@ date: 2026-01-19
 description: 《PostgreSQL：从 0 基础到大师》第 19 章：Buffer Manager。
 ---
 这是《PostgreSQL：从 0 基础到大师》的独立章节版。本章从概念、实操和生产排查三个视角展开，代码块保留了原书可直接运行的版本。
-{% raw %}
 Buffer Manager 管理 shared_buffers 中的数据页缓存，决定哪些页留在内存、哪些页被写出以及如何减少磁盘 IO。
 
 ### 19.1 页面结构
@@ -159,4 +158,3 @@ Buffer Manager 决定数据页的内存命中率。shared_buffers、effective_ca
 3. work_mem 为什么不能盲目调大？
 4. 检查点如何造成 IO 抖动？
 5. 如何查看哪些对象占用缓冲？
-{% endraw %}
