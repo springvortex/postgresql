@@ -3,9 +3,9 @@ layout: mypost
 title: 第 19 章：Buffer Manager
 categories: [PostgreSQL]
 date: 2026-01-19
-description: 《PostgreSQL：从 0 基础到大师》第 19 章：Buffer Manager。
+description: 《PostgreSQL 零基础实战指南》第 19 章：Buffer Manager。
 ---
-这是《PostgreSQL：从 0 基础到大师》的独立章节版。本章从概念、实操和生产排查三个视角展开，代码块保留了原书可直接运行的版本。
+这是《PostgreSQL 零基础实战指南》的独立章节版。本章从概念、实操和生产排查三个视角展开，代码块保留了原书可直接运行的版本。
 Buffer Manager 管理 shared_buffers 中的数据页缓存，决定哪些页留在内存、哪些页被写出以及如何减少磁盘 IO。
 
 ### 19.1 页面结构
